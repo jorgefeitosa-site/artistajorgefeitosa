@@ -96,6 +96,9 @@ export default function Footer({ currentLang }: FooterProps) {
         <a className="hover:underline underline-offset-4" href={currentLang === 'pt' ? '/artista/' : '/en/artist/'}>
           {currentLang === 'pt' ? 'Biografia completa' : 'Full biography'}
         </a>
+        <a className="hover:underline underline-offset-4" href="https://www.linkedin.com/in/jorgedossantosfeitosa/" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
         <a className="hover:underline underline-offset-4" href={currentLang === 'pt' ? '/obras/' : '/en/works/'}>
           {currentLang === 'pt' ? 'Séries e obras' : 'Works and series'}
         </a>

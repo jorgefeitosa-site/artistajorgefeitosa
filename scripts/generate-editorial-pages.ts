@@ -129,7 +129,8 @@ function bioPage(lang) {
       el('p', lang === 'pt' ? entry.subtitlePT : entry.subtitleEN) + '</li>').join('\n');
   return '<div class="masthead">' + el('span', t.research, 'eyebrow') +
     el('h1', t.bioTitle) + el('p', about.paragraph, 'lede') + '</div>' +
-    '<section class="section"><h2>' + esc(t.bio) + '</h2>' + paragraphs + '</section>' +
+    '<section class="section"><h2>' + esc(t.bio) + '</h2>' + paragraphs +
+    '<p><a href="https://www.linkedin.com/in/jorgedossantosfeitosa/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></section>' +
     '<section class="section"><h2>' + esc(t.timeline) + '</h2>' +
     '<ol class="event-list">' + timeline + '</ol></section>' +
     '<section class="section"><h2>' + esc(t.references) + '</h2>' +
@@ -204,6 +205,7 @@ function htmlPage(page, lang) {
     image: domain + '/hero.jpeg',
     sameAs: [
       'https://www.instagram.com/jorgefeitosa.artista/',
+      'https://www.linkedin.com/in/jorgedossantosfeitosa/',
       'https://www.acervojorgefeitosa.com/jorge-feitosa-artista-visual/',
       'https://www.wikidata.org/wiki/Q142129894'
     ],
